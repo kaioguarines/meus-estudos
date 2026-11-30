@@ -25,9 +25,9 @@ Os exercícios estão organizados na pasta `src` divididos por módulos e tópic
 - [x] Introdução à linguagem Java e configuração do ambiente
 - [x] Estrutura Sequencial
 - [x] Estrutura Condicional
-- [ ] Estruturas Repetitivas (`while`, `for`, `do-while`)
+- [x] Estruturas Repetitivas (`while`, `for`, `do-while`)
 - [x] Introdução à Programação Orientada a Objetos (Classes, Atributos, Métodos)
-- [ ] Construtores, palavra `this`, sobrecarga e encapsulamento
+- [x] Construtores, palavra `this`, sobrecarga e encapsulamento
 - [ ] Comportamento de memória, arrays e listas
 - [ ] Tópicos especiais em Java: Data-hora
 - [ ] Enumerações e composição
