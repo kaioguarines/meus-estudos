@@ -1,4 +1,4 @@
-cat << 'EOF' > README.md
+
 # ☕ Meus Estudos de Java
 
 Repositório dedicado aos exercícios, anotações e projetos práticos desenvolvidos durante meus estudos de **Java** e **Programação Orientada a Objetos**.
