@@ -1,0 +1,10 @@
+# IDE (IntelliJ / VS Code)
+.idea/
+*.iml
+.vscode/
+
+# Build / Compiled outputs
+out/
+target/
+bin/
+*.class
